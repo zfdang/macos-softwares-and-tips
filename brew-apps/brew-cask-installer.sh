@@ -32,7 +32,6 @@ brew install --cask foxitreader
 brew install --cask gimp
 brew install --cask hammerspoon
 brew install --cask iina
-brew install --cask iterm2
 brew install --cask karabiner-elements
 brew install --cask maccy
 brew install --cask neteasemusic
@@ -41,6 +40,7 @@ brew install --cask sublime-text
 brew install --cask visual-studio-code
 brew install --cask thunder
 brew install --cask maczip
-brew install --cask shottr
+brew install --cask macshot
+brew install --cask ghostty
 
 echo "Done..."

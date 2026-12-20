@@ -2,7 +2,17 @@
 
 ## 1. 截屏
 
-https://shottr.cc/
+MacShot
+https://github.com/sw33tLie/macshot
+
+brew install --cask macshot
+
+## Terminal
+
+Ghostty
+https://ghostty.org/
+
+brew install --cask ghostty
 
 ## 2. 剪贴板
 
