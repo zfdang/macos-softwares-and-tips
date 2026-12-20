@@ -20,12 +20,11 @@
 
 鉴于网络环境的差异，建议首先安装VPN软件，根据自己的需要选择
 
-> Cisco AnyConnect Secure Mobility Client
-> 
-> ClashX Pro
+> Sparkle
+> https://github.com/xishang0128/sparkle
 >
-> Clash Verge Rev
-> https://github.com/clash-verge-rev/
+> Tailscale
+> https://tailscale.com/
 
 ### brew
 

@@ -81,5 +81,4 @@ brew install --cask quickrecorder
 brew install --cask sublime-text
 brew install --cask visual-studio-code
 brew install --cask wechattweak-cli
-brew install --cask welly
 echo "And done..."
